@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "ternssh",
-      "database_id": "local-ternssh-db",
+      "database_id": "968af263-f5a2-412b-be7d-b2d719c3fc5d",
       "migrations_dir": "server/migrations"
     }
   ],
